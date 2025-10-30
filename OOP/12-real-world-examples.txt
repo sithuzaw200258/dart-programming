@@ -1,0 +1,11 @@
+| Feature                        | **Pure (Concrete) Class** | **Abstract Class**           | **Interface**                        | **Polymorphism**                                   |
+| ------------------------------ | ------------------------- | --------------------------   | ---------------------------------    | -------------------------------------------------- |
+| **Keyword**                    | `class`                   | `abstract class`             | `implements` (any class)             | — (concept)                                        |
+| **Can be instantiated?**       | ✅ Yes                    | ❌ No                       | ❌ No (acts as contract)             | ✅ Depends on inheritance                         |
+| **Contains abstract methods?** | ❌ No                     | ✅ Can have                 | ✅ Must have (no body)              | ✅ Uses overridden methods                         |
+| **Contains concrete methods?** | ✅ Yes                    | ✅ Yes                      | ❌ No                               | ✅ Depends on type                                 |
+| **Purpose**                    | Create real objects        | Provide a template          | Enforce a structure                  | Allow many forms (dynamic behavior)                |
+| **Usage**                      | Directly used              | Extended by other classes   | Implemented by other classes         | Achieved through inheritance/interfaces            |
+| **Example Keyword**            | `class Dog {}`             | `abstract class Animal {}`  | `class Dog implements Animal {}`     | `Animal a = Dog();`                                |
+| **Inheritance Supported?**     | ✅ Yes                    | ✅ Yes                      | ✅ Implemented                       | ✅ Behavior changes dynamically                   |
+| **Real-world Analogy**         | A finished car            | A car blueprint              | A contract that must be fulfilled    | Same action, different vehicles behave differently |
